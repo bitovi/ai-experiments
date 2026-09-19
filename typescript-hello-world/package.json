@@ -1,0 +1,19 @@
+{
+  "name": "typescript-hello-world",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A minimal TypeScript HTTP server that returns \"Hello, World!\" and exposes standard health and readiness endpoints.",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "test": "tsc && node --test dist/server.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.9.3"
+  }
+}
